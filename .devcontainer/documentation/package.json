@@ -5,6 +5,6 @@
   "description": "Node.js based tooling installed in the documentation image (diagram rendering for documentation builds).",
   "dependencies": {
     "@mermaid-js/mermaid-cli": "12.2.0",
-    "puppeteer": "25.16.0"
+    "puppeteer": "25.18.1"
   }
 }
