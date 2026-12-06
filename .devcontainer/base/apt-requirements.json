@@ -1,11 +1,11 @@
 {
   "bash-completion": "1:2.16.0-8build1",
-  "ca-certificates": "20260816ubuntu0.26.04.2",
+  "ca-certificates": "20261130ubuntu0.26.04.1",
   "gh": "2.46.0-4",
-  "git": "1:2.53.0-1ubuntu1.1",
+  "git": "1:2.53.0-1ubuntu1.2",
   "gnupg2": "2.4.8-4ubuntu3.1",
   "gnuplot-qt": "6.0.2+dfsg1-2ubuntu2",
-  "libgl1-mesa-dev": "26.0.8-1ubuntu0.3",
+  "libgl1-mesa-dev": "26.2.4-1ubuntu1~26.04.1",
   "libxcb-cursor0": "0.1.6-1",
   "libxcb-xinerama0": "1.17.0-2ubuntu1",
   "libxkbcommon-dev": "1.13.1-1",
@@ -23,12 +23,12 @@
   "qml6-module-qtquick-window": "6.10.2+dfsg-3",
   "qml6-module-qtquick3d": "6.10.2-1",
   "qml6-module-qtquick3d-helpers": "6.10.2-1",
-  "libgl1-mesa-dri": "26.0.8-1ubuntu0.3",
+  "libgl1-mesa-dri": "26.2.4-1ubuntu1~26.04.1",
   "xvfb": "2:21.1.22-1ubuntu1.3",
   "xauth": "1:1.1.2-1.1build1",
   "udev": "259.9-0ubuntu0.1",
   "wget": "1.25.0-2ubuntu4.4",
   "xsltproc": "1.1.45-0.1",
   "xz-utils": "5.8.3-1ubuntu0.1",
-  "qemu-system-arm": "1:10.2.1+ds-1ubuntu3.3"
+  "qemu-system-arm": "1:10.2.1+ds-1ubuntu3.4"
 }
