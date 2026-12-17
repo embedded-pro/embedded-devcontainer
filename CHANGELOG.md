@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/) and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [7.6.0](https://github.com/embedded-pro/embedded-devcontainer/compare/v7.5.1...v7.6.0) (2026-12-17)
+
+
+### Features
+
+* Bump cmake from 4.4.4 to 4.4.5 in /.devcontainer ([#180](https://github.com/embedded-pro/embedded-devcontainer/issues/180)) ([6e39208](https://github.com/embedded-pro/embedded-devcontainer/commit/6e3920816bf3496e5cd879c122a12800eb68c39c))
+* Bump dompurify ([#185](https://github.com/embedded-pro/embedded-devcontainer/issues/185)) ([ea69c45](https://github.com/embedded-pro/embedded-devcontainer/commit/ea69c45d2d89a239711c64bac542d2f1bf00c6b5))
+* Bump puppeteer in /.devcontainer/documentation ([#183](https://github.com/embedded-pro/embedded-devcontainer/issues/183)) ([8134d14](https://github.com/embedded-pro/embedded-devcontainer/commit/8134d14a3dab460a001434aa62d10388e64f4051))
+
 ## [7.5.1](https://github.com/embedded-pro/embedded-devcontainer/compare/v7.5.0...v7.5.1) (2026-11-23)
 
 
