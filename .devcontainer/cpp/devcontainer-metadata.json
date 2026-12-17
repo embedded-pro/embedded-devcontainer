@@ -14,7 +14,7 @@
         "ms-vscode.cmake-tools@1.25.10",
         "ms-vscode.cpptools@1.35.6",
         "ms-vsliveshare.vsliveshare@1.1.122",
-        "sonarsource.sonarlint-vscode@6.4.0"
+        "sonarsource.sonarlint-vscode@6.5.0"
       ],
       "settings": {
         "C_Cpp.intelliSenseEngine": "disabled",
